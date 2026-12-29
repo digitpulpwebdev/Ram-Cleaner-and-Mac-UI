@@ -51,6 +51,8 @@
 - On a PC with about 6 GB of RAM or less, it switches to a light mode.
 - If it ever stops, the normal Windows taskbar comes back by itself.
 - It starts by itself when you sign in to Windows.
+- In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: nothing is drawn over your windows and it does not clean memory.
+- The animation when a window opens is off, to keep slower PCs smooth. You can turn on **Window Open Animation** in the control centre.
 - The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
 
@@ -191,7 +193,7 @@ Get-FileHash ".\Glassvo*Setup.exe"
 The result must be:
 
 ```text
-9274B2EF3B7CC77E888F0142537ABC5C1A17CB8F5584733C247747DD27D9AEFB
+61512EEE3C10545047E3B582820557817E8B848A73D80C0EFCE1AF6A0E00EB2B
 ```
 
 ## License
