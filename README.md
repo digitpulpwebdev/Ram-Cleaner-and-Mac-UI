@@ -10,7 +10,7 @@
 <p align="center">A Mac-style desktop, glass dock, Launchpad and RAM cleaner for Windows 11.<br>One small file. No setup needed after installing.</p>
 
 <p align="center">
-  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/archive/refs/heads/main.zip"><b>⬇ Download ZIP</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Mac%20UI%20by%20Fizz%20Setup.exe"><b>⬇ Download</b></a> &nbsp;·&nbsp;
   <a href="#install">Install</a>
 </p>
 
@@ -44,9 +44,11 @@
 <p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4"><img src="assets/install.webp" alt="How to install Mac UI by Fizz, step by step" width="860"></a></p>
 <p align="center"><b><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4">▶ Get this video with voice</a></b></p>
 
-1. Click **[Download ZIP](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/archive/refs/heads/main.zip)**.
-2. Right-click the ZIP file and choose **Extract All**.
-3. Open **`Mac UI by Fizz Setup.exe`** and click **Install**.
+1. Click **[Mac UI by Fizz Setup.exe](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/main/Mac%20UI%20by%20Fizz%20Setup.exe)** in the file list above, then click the **download button** on the right. Or use this **[direct download](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Mac%20UI%20by%20Fizz%20Setup.exe)**.
+2. Open the file you just downloaded.
+3. Click **Install**, then **Done**.
+
+Your browser may ask if you want to keep the file. Choose **Keep**.
 
 Windows may show a blue "Windows protected your PC" screen, because the file has no paid company signature yet. Click **More info**, then **Run anyway**.
 
