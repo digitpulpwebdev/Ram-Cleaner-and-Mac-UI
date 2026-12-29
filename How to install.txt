@@ -1,0 +1,11 @@
+MAC UI BY FIZZ
+
+1. Open "Mac UI by Fizz Setup.exe"
+2. If a blue screen appears: More info > Run anyway
+3. Click Install, then Done
+4. Press the Windows key to open Launchpad
+
+Remove: Settings > Apps > Mac UI by Fizz > Uninstall
+Needs Windows 11 (64-bit).
+
+Made by Fizz at Digitpulp
