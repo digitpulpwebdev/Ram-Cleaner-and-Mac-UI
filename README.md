@@ -41,6 +41,9 @@
 
 ## Install
 
+<p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4"><img src="assets/install.webp" alt="How to install Mac UI by Fizz, step by step" width="860"></a></p>
+<p align="center"><b><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4">▶ Get this video with voice</a></b></p>
+
 1. Click **[Download ZIP](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/archive/refs/heads/main.zip)**.
 2. Right-click the ZIP file and choose **Extract All**.
 3. Open **`Mac UI by Fizz Setup.exe`** and click **Install**.
