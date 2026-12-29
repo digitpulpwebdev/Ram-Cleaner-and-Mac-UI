@@ -11,8 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/archive/refs/heads/main.zip"><b>⬇ Download ZIP</b></a> &nbsp;·&nbsp;
-  <a href="#install">Install</a> &nbsp;·&nbsp;
-  <a href="#bangla">বাংলায় নিয়ম</a>
+  <a href="#install">Install</a>
 </p>
 
 <p align="center"><img src="assets/desktop.jpg" alt="Mac-style desktop with glass icons, dock, Files window and notification card" width="860"></p>
@@ -72,18 +71,6 @@ Windows may show a blue "Windows protected your PC" screen, because the file has
 | Change settings or quit | Click the arrow, bottom right |
 
 **Glass looks flat?** Turn on Settings > Personalization > Colors > **Transparency effects**, and turn off battery saver.
-
-<a name="bangla"></a>
-
-## বাংলায় নিয়ম
-
-1. উপরের **Download ZIP** চাপুন।
-2. ZIP ফাইলে রাইট-ক্লিক করে **Extract All** দিন।
-3. **`Mac UI by Fizz Setup.exe`** খুলে **Install** চাপুন।
-4. নীল পর্দা এলে **More info**, তারপর **Run anyway** চাপুন।
-5. **Windows** বোতাম চাপলেই সব অ্যাপ দেখা যাবে।
-
-**মুছতে চাইলে:** Settings > Apps > Mac UI by Fizz > Uninstall
 
 ## Built with
 
