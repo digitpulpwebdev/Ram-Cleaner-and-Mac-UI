@@ -1,50 +1,54 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/digitpulp-logo-dark.png">
-    <img src="assets/digitpulp-logo.png" alt="Digitpulp" width="240">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/digitpulp-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/digitpulp-logo.png" alt="Digitpulp" width="220">
   </picture>
 </p>
 
-<h1 align="center">Mac UI by Fizz</h1>
+<h1 align="center">Glasvo</h1>
 
-<p align="center">A Mac-style desktop, glass dock, Launchpad and RAM cleaner for Windows 11.<br>One small file. No setup needed after installing.</p>
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 234 KB. Free.</p>
+
+<p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
+
+<p align="center"><b>By Digitpulp · Developed by Fizz</b><br>In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></p>
 
 <p align="center">
-  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Mac%20UI%20by%20Fizz%20Setup.exe"><b>⬇ Download</b></a> &nbsp;·&nbsp;
-  <a href="#install">Install</a>
+  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glasvo%20Setup.exe"><b>⬇ Download free</b></a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#built-with">Built with</a> &nbsp;·&nbsp;
+  <a href="#security-and-privacy">Security</a>
 </p>
 
-<p align="center"><img src="assets/desktop.jpg" alt="Mac-style desktop with glass icons, dock, Files window and notification card" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/desktop.jpg" alt="Glass desktop with menu bar, open File menu, Files window and dock" width="860"></p>
 
 ## What you get
 
 | | |
 |---|---|
-| **Glass dock** | Your pinned and open apps in a floating bar with smooth motion |
+| **Glass dock** | Your pinned and open apps. Windows stop above it, so it stays in view in WhatsApp, Google Meet and every other normal window |
+| **Menu bar** | File, Edit, View, History, Bookmarks, Window and Help for the app you are using |
+| **Status icons** | Memory, battery, sound, network, search, control centre, date and time |
 | **Launchpad** | Press the Windows key, type a name, press Enter |
-| **Mac desktop** | Your desktop icons become glass tiles, lined up on the right |
-| **System menu** | Top left: settings, Force Quit, lock, sleep, restart and shut down |
-| **RAM cleaner** | Shows memory use live. Frees idle memory by itself, or with one click |
-| **Window buttons** | Red, yellow and green, on the left |
+| **Window buttons** | Close, minimise and zoom, on the left |
+| **Memory cleaner** | Shows memory use live and frees idle memory. It never cleans by itself during a call |
 | **Notification card** | New messages in a clean glass card |
-| **Files** | A simple, glassy file manager |
-| **Screenshot** | One click, bottom right |
+| **Glass desktop** | Desktop icons become tidy glass tiles on the right |
+| **Files** | A simple, fast file manager |
 
-### Smart by itself
+### Light on your PC
 
-- On a PC with about 6 GB of RAM or less, it switches to a **light mode** that uses less memory and does less in the background.
-- Icons and Launchpad pages fit themselves to your screen size.
-- If the dock ever stops, the normal Windows taskbar comes back.
+- The glass is drawn once and kept, so videos and calls run freely behind it.
+- Animations and background work slow down during calls.
+- On a PC with about 6 GB of RAM or less, it switches to a light mode.
+- If it ever stops, the normal Windows taskbar comes back by itself.
 
-<p align="center"><img src="assets/launchpad.jpg" alt="Launchpad with search" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/launchpad.jpg" alt="Launchpad with search" width="860"></p>
 <p align="center"><sub>Pictures are illustrations of the design. Your own apps and wallpaper will show on your PC.</sub></p>
 
 ## Install
 
-<p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4"><img src="assets/install.webp" alt="How to install Mac UI by Fizz, step by step" width="860"></a></p>
-<p align="center"><b><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/assets/install.mp4">▶ Get this video with voice</a></b></p>
-
-1. Click **[Mac UI by Fizz Setup.exe](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/main/Mac%20UI%20by%20Fizz%20Setup.exe)** in the file list above, then click the **download button** on the right. Or use this **[direct download](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Mac%20UI%20by%20Fizz%20Setup.exe)**.
+1. Click **[Glasvo Setup.exe](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/main/Glasvo%20Setup.exe)** in the file list above, then click the **download button** on the right. Or use this **[direct download](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glasvo%20Setup.exe)**.
 2. Open the file you just downloaded.
 3. Click **Install**, then **Done**.
 
@@ -52,15 +56,21 @@ Your browser may ask if you want to keep the file. Choose **Keep**.
 
 Windows may show a blue "Windows protected your PC" screen, because the file has no paid company signature yet. Click **More info**, then **Run anyway**.
 
-**To remove it:** Settings > Apps > Mac UI by Fizz > Uninstall. Your Windows taskbar and your old desktop icon places come back, and your files stay as they are.
+**Each person downloads their own copy, free, from this page.** A setup file or app folder passed on by someone else does not install or run.
+
+**Have the older version?** Just install this one. It takes over your settings and removes the old one.
+
+**To remove it:** Settings > Apps > Glasvo > Uninstall. Your Windows taskbar and your old desktop icon places come back, and your files stay as they are.
 
 ### What your PC needs
 
 | | |
 |---|---|
-| Windows | Windows 11, 64-bit (not S mode) |
+| Windows | Windows 11, or Windows 10 version 1809 and newer. 64-bit, not S mode |
 | RAM | 4 GB or more |
 | Space | About 2 MB |
+
+Windows 10 support is new. If something looks wrong there, please open an issue on this page.
 
 ## How to use
 
@@ -68,47 +78,98 @@ Windows may show a blue "Windows protected your PC" screen, because the file has
 |---|---|
 | Open Launchpad | Press the **Windows** key, or click the first dock icon |
 | Open the normal Windows Start menu | Right-click the first dock icon |
-| Lock, restart or shut down | Click the app name, top left |
-| Line up the desktop icons again | Click the app name, then **Tidy Up Desktop** |
-| Get the old desktop back | Click the arrow, bottom right, then **Mac Desktop** |
-| Free up RAM | Click the **RAM** button, top right |
+| Lock, sleep, restart or shut down | Click the **Glasvo mark**, top left |
+| Hide or quit the app in front | Click the app name, top left |
+| Put a window on one half of the screen | **Window** > Left Half or Right Half |
+| Change the sound | Click the speaker, top right |
+| Free up memory | Click the memory ring, top right |
 | Keep an app in the dock | Right-click its icon, then **Keep in Dock** |
-| Change settings or quit | Click the arrow, bottom right |
+| Get the dock in a full screen video | Rest the mouse at the bottom edge |
+| Change settings or quit | Click the control centre, top right |
 
-**Glass looks flat?** Turn on Settings > Personalization > Colors > **Transparency effects**, and turn off battery saver.
+The menus press the usual shortcut keys of each app (for example Ctrl+T for a new tab). A few apps use other keys, so some lines may do nothing there.
 
 ## Built with
 
+27 technologies.
+
+**The app**
+
 <table align="center">
   <tr>
-    <td align="center" width="130"><img src="assets/tech-csharp.svg" width="60" alt=""><br><sub>C#</sub></td>
-    <td align="center" width="130"><img src="assets/tech-dotnet.svg" width="60" alt=""><br><sub>.NET Framework</sub></td>
-    <td align="center" width="130"><img src="assets/tech-windows.svg" width="60" alt=""><br><sub>Windows 11 API</sub></td>
-    <td align="center" width="130"><img src="assets/tech-composition.svg" width="60" alt=""><br><sub>Windows Composition</sub></td>
-    <td align="center" width="130"><img src="assets/tech-direct3d.svg" width="60" alt=""><br><sub>Direct3D 11</sub></td>
-    <td align="center" width="130"><img src="assets/tech-automation.svg" width="60" alt=""><br><sub>UI Automation</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-csharp.svg" width="54" alt=""><br><sub>C#</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-dotnet.svg" width="54" alt=""><br><sub>.NET Framework</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-win32.svg" width="54" alt=""><br><sub>Win32 API</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-winrt.svg" width="54" alt=""><br><sub>Windows Runtime</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-com.svg" width="54" alt=""><br><sub>COM</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-composition.svg" width="54" alt=""><br><sub>Windows Composition</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-direct3d.svg" width="54" alt=""><br><sub>Direct3D 11</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-dwm.svg" width="54" alt=""><br><sub>Desktop Window Manager</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-gdi.svg" width="54" alt=""><br><sub>GDI+</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-automation.svg" width="54" alt=""><br><sub>UI Automation</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-audio.svg" width="54" alt=""><br><sub>Core Audio</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-shell.svg" width="54" alt=""><br><sub>Windows Shell</sub></td>
   </tr>
 </table>
 
-## Safety and privacy
+**Security and packaging**
 
-- It sends nothing to the internet and collects nothing.
+<table align="center">
+  <tr>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-defender.svg" width="54" alt=""><br><sub>Microsoft Defender scan</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-sha256.svg" width="54" alt=""><br><sub>SHA-256 checksum</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-aslr.svg" width="54" alt=""><br><sub>ASLR (64-bit)</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-dep.svg" width="54" alt=""><br><sub>DEP</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-deflate.svg" width="54" alt=""><br><sub>DEFLATE packing</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-powershell.svg" width="54" alt=""><br><sub>PowerShell</sub></td>
+  </tr>
+</table>
+
+**This page and the video**
+
+<table align="center">
+  <tr>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-html.svg" width="54" alt=""><br><sub>HTML5</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-css.svg" width="54" alt=""><br><sub>CSS3</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-javascript.svg" width="54" alt=""><br><sub>JavaScript</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-svg.svg" width="54" alt=""><br><sub>SVG</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-webp.svg" width="54" alt=""><br><sub>WebP</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-ffmpeg.svg" width="54" alt=""><br><sub>FFmpeg</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-nodejs.svg" width="54" alt=""><br><sub>Node.js</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-python.svg" width="54" alt=""><br><sub>Python</sub></td>
+    <td align="center" width="130"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/tech-git.svg" width="54" alt=""><br><sub>Git</sub></td>
+  </tr>
+</table>
+
+## Security and privacy
+
+- It sends nothing to the internet and collects nothing. No account, no ads.
 - It installs only for you and does not ask for administrator rights.
+- It loads Windows parts only from the Windows folder, so a planted file next to it is not picked up.
+- Both programs and the setup use Windows memory protection (ASLR and DEP).
+- Every release is scanned with Microsoft Defender before it is uploaded.
 - It reads notifications on your screen only to show them in the glass card. It watches the Windows key only to open Launchpad, and never stores what you type.
-- **Download it only from this page.** To check that your file is the original, run this in PowerShell in the extracted folder:
+- **Download it only from this page.** To check that your file is the original, open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash ".\Mac UI by Fizz Setup.exe"
+Get-FileHash ".\Glasvo Setup.exe"
 ```
 
 The result must be:
 
 ```text
-CA4B2E3F6629A4026B00B09305210CAC5B54A551286B134225335A55ADCDA96A
+C1B228A3694FE2949769007FFAB6CB52CC2783D395C4C94E7FF256266161FA61
 ```
 
 ## License
 
-Free to use. The source code is not public. See [LICENSE.txt](LICENSE.txt).
+Totally free to use, at home and at work. Copyright (c) 2026 Digitpulp. All rights reserved. The source code is not public.
 
-<p align="center"><sub>Made by <b>Fizz</b> at <b>Digitpulp</b>. Not connected with Apple or Microsoft. Mac is a trademark of Apple Inc., Windows is a trademark of Microsoft.</sub></p>
+You may not, without written permission from Digitpulp: sell it or publish it under another name; change it or share a changed copy; or take the program apart to copy its source code, except where the law allows it. The app is provided "as is", without any warranty.
+
+<p align="center"><b>Glasvo</b><br><sub>Developed by <b>Fizz</b> · In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></sub></p>
+<p align="center"><sub>An independent app. Not connected with Apple or Microsoft. Windows is a trademark of Microsoft.</sub></p>
