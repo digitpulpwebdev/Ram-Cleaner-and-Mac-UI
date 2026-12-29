@@ -7,7 +7,7 @@
 
 <h1 align="center">Mac UI by Fizz</h1>
 
-<p align="center">A Mac-style glass dock, Launchpad and RAM cleaner for Windows 11.<br>One small file. No setup needed after installing.</p>
+<p align="center">A Mac-style desktop, glass dock, Launchpad and RAM cleaner for Windows 11.<br>One small file. No setup needed after installing.</p>
 
 <p align="center">
   <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/archive/refs/heads/main.zip"><b>⬇ Download ZIP</b></a> &nbsp;·&nbsp;
@@ -15,7 +15,7 @@
   <a href="#bangla">বাংলায় নিয়ম</a>
 </p>
 
-<p align="center"><img src="assets/desktop.jpg" alt="Glass dock, Files window and notification card" width="860"></p>
+<p align="center"><img src="assets/desktop.jpg" alt="Mac-style desktop with glass icons, dock, Files window and notification card" width="860"></p>
 
 ## What you get
 
@@ -23,6 +23,8 @@
 |---|---|
 | **Glass dock** | Your pinned and open apps in a floating bar with smooth motion |
 | **Launchpad** | Press the Windows key, type a name, press Enter |
+| **Mac desktop** | Your desktop icons become glass tiles, lined up on the right |
+| **System menu** | Top left: settings, Force Quit, lock, sleep, restart and shut down |
 | **RAM cleaner** | Shows memory use live. Frees idle memory by itself, or with one click |
 | **Window buttons** | Red, yellow and green, on the left |
 | **Notification card** | New messages in a clean glass card |
@@ -46,7 +48,7 @@
 
 Windows may show a blue "Windows protected your PC" screen, because the file has no paid company signature yet. Click **More info**, then **Run anyway**.
 
-**To remove it:** Settings > Apps > Mac UI by Fizz > Uninstall. Your Windows taskbar comes back and your files stay as they are.
+**To remove it:** Settings > Apps > Mac UI by Fizz > Uninstall. Your Windows taskbar and your old desktop icon places come back, and your files stay as they are.
 
 ### What your PC needs
 
@@ -62,6 +64,9 @@ Windows may show a blue "Windows protected your PC" screen, because the file has
 |---|---|
 | Open Launchpad | Press the **Windows** key, or click the first dock icon |
 | Open the normal Windows Start menu | Right-click the first dock icon |
+| Lock, restart or shut down | Click the app name, top left |
+| Line up the desktop icons again | Click the app name, then **Tidy Up Desktop** |
+| Get the old desktop back | Click the arrow, bottom right, then **Mac Desktop** |
 | Free up RAM | Click the **RAM** button, top right |
 | Keep an app in the dock | Right-click its icon, then **Keep in Dock** |
 | Change settings or quit | Click the arrow, bottom right |
@@ -107,7 +112,7 @@ Get-FileHash ".\Mac UI by Fizz Setup.exe"
 The result must be:
 
 ```text
-672D3935FB1A042FB39799C7532BF4E2639486D55A42B46CB932B25C7201B322
+CA4B2E3F6629A4026B00B09305210CAC5B54A551286B134225335A55ADCDA96A
 ```
 
 ## License
