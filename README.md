@@ -7,9 +7,9 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-232%20KB-14a86e" alt="Size 232 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
-<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 230 KB. Free.</p>
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 232 KB. Free.</p>
 
 <p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
 
@@ -42,7 +42,7 @@
 | **Memory cleaner** | Shows memory use live and frees idle memory. It never cleans by itself during a call |
 | **Notification card** | New messages in a clean glass card |
 | **Glass desktop** | Desktop icons become tidy glass tiles on the right |
-| **Files** | A simple, fast file manager |
+| **Files** | A simple, fast file manager. A folder opened from any app, or with "Show in folder", appears here |
 
 ### Light on your PC
 
@@ -50,6 +50,8 @@
 - Animations and background work slow down during calls.
 - On a PC with about 6 GB of RAM or less, it switches to a light mode.
 - If it ever stops, the normal Windows taskbar comes back by itself.
+- It starts by itself when you sign in to Windows.
+- The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
 
 ### For video editors and coders
@@ -110,6 +112,7 @@ Windows 10 support is new. If something looks wrong there, please open an issue 
 | Keep an app in the dock | Right-click its icon, then **Keep in Dock** |
 | Get the dock in a full screen video | Rest the mouse at the bottom edge |
 | Change settings or quit | Click the control centre, top right |
+| Use the normal Windows folder window | In Files, **•••** > **Open in Windows Explorer**, or turn off **Open Folders in Files** in the control centre |
 
 The menus press the usual shortcut keys of each app (for example Ctrl+T for a new tab). A few apps use other keys, so some lines may do nothing there.
 
@@ -188,7 +191,7 @@ Get-FileHash ".\Glassvo*Setup.exe"
 The result must be:
 
 ```text
-C9E955868722AC99B724794371123F259B3B0DE268C8E07E18FC5BD3536851C7
+14895DD8CE4140A6D6715B9E951F1EB654CC7E389782952A61619754A8F7D0C8
 ```
 
 ## License
