@@ -7,7 +7,7 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/github/downloads/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/total?label=downloads&color=2ea44f" alt="Downloads"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
 <p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 230 KB. Free.</p>
 
@@ -16,7 +16,7 @@
 <p align="center"><b>By Digitpulp · Developed by Fizz</b><br>In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></p>
 
 <p align="center">
-  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/releases/latest/download/Glassvo.UI.Setup.exe"><b>⬇ Download free</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glassvo%20UI%20Setup.exe"><b>⬇ Download free</b></a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#ram-cleaner">RAM cleaner</a> &nbsp;·&nbsp;
   <a href="#built-with">Built with</a> &nbsp;·&nbsp;
@@ -67,7 +67,7 @@ How much comes back depends on what is open. In one test, a single click gave ba
 
 ## Install
 
-1. Click **[⬇ Download Glassvo UI](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/releases/latest/download/Glassvo.UI.Setup.exe)**. You can also click the setup file in the list above, then the **download button** on the right.
+1. Click **[⬇ Download Glassvo UI](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glassvo%20UI%20Setup.exe)**. You can also click the setup file in the list above, then the **download button** on the right.
 2. Open the file you just downloaded.
 3. Click **Install**, then **Done**.
 
