@@ -25,6 +25,11 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/desktop.jpg" alt="Glass desktop with menu bar, open File menu, Files window and dock" width="860"></p>
 
+## Watch it (2 minutes)
+
+<p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/media/assets/glassvo-ui.mp4"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/video.jpg" width="860" alt="Watch the two minute video"></a></p>
+<p align="center"><sub>Download, install and what it does. The screens in the video are illustrations.</sub></p>
+
 ## What you get
 
 | | |
