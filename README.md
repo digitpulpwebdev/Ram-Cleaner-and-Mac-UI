@@ -7,9 +7,9 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-235%20KB-14a86e" alt="Size 235 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
-<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 230 KB. Free.</p>
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 235 KB. Free.</p>
 
 <p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
 
@@ -48,10 +48,11 @@
 
 - The glass is drawn once and kept, so videos and calls run freely behind it.
 - Animations and background work slow down during calls.
-- On a PC with about 6 GB of RAM or less, it switches to a light mode.
+- On a PC with 8 GB of RAM or less, it switches to a light mode.
 - If it ever stops, the normal Windows taskbar comes back by itself.
 - It starts by itself when you sign in to Windows.
-- In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: nothing is drawn over your windows and it does not clean memory.
+- It updates itself, so you install it only once.
+- In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: it reads the screen as little as it can and does not clean memory.
 - The animation when a window opens is off, to keep slower PCs smooth. You can turn on **Window Open Animation** in the control centre.
 - The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
@@ -178,7 +179,8 @@ The menus press the usual shortcut keys of each app (for example Ctrl+T for a ne
 
 ## Security and privacy
 
-- It sends nothing to the internet and collects nothing. No account, no ads.
+- It collects nothing and sends nothing about you or your files. No account, no ads.
+- It goes online only to look on this GitHub page for a new version, and installs one only if it carries the developer's signature. You can turn **Automatic Updates** off in the control centre.
 - It installs only for you and does not ask for administrator rights.
 - It loads Windows parts only from the Windows folder, so a planted file next to it is not picked up.
 - Both programs and the setup use Windows memory protection (ASLR and DEP).
@@ -193,7 +195,7 @@ Get-FileHash ".\Glassvo*Setup.exe"
 The result must be:
 
 ```text
-61512EEE3C10545047E3B582820557817E8B848A73D80C0EFCE1AF6A0E00EB2B
+C2FC1F51102925AF2F8A3A2A62B7ECDE1A7338E9B9CC43C8C3B4A02E893CA04D
 ```
 
 ## License
