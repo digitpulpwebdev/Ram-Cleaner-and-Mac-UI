@@ -27,8 +27,8 @@
 
 ## Watch it (2 minutes)
 
-<p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/media/assets/glassvo-ui.mp4"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/video.jpg" width="860" alt="Watch the two minute video"></a></p>
-<p align="center"><sub>Download, install and what it does. The screens in the video are illustrations.</sub></p>
+<p align="center"><a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/media/assets/glassvo-ui.mp4"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/video.jpg" width="860" alt="Watch the two minute video"></a></p>
+<p align="center"><sub>Click the picture to get the video (8 MB). It shows download, install and what the app does. The screens in it are illustrations.</sub></p>
 
 ## What you get
 
