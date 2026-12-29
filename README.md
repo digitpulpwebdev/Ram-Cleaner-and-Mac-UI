@@ -7,9 +7,9 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-232%20KB-14a86e" alt="Size 232 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
-<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 232 KB. Free.</p>
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 230 KB. Free.</p>
 
 <p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
 
@@ -82,7 +82,7 @@ Your browser may ask if you want to keep the file. Choose **Keep**.
 
 Windows may show a blue "Windows protected your PC" screen, because the file has no paid company signature yet. Click **More info**, then **Run anyway**.
 
-**Each person downloads their own copy, free, from this page.** A setup file or app folder passed on by someone else does not install or run.
+**Free for everyone.** Download it from this page, so you know the file is the original.
 
 **Have the older version?** Just install this one. It takes over your settings and removes the old one.
 
@@ -191,7 +191,7 @@ Get-FileHash ".\Glassvo*Setup.exe"
 The result must be:
 
 ```text
-14895DD8CE4140A6D6715B9E951F1EB654CC7E389782952A61619754A8F7D0C8
+9274B2EF3B7CC77E888F0142537ABC5C1A17CB8F5584733C247747DD27D9AEFB
 ```
 
 ## License
