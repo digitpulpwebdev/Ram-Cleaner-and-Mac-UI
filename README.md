@@ -5,17 +5,20 @@
   </picture>
 </p>
 
-<h1 align="center">Glasvo</h1>
+<h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 234 KB. Free.</p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/github/downloads/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/total?label=downloads&color=2ea44f" alt="Downloads"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-230%20KB-14a86e" alt="Size 230 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 230 KB. Free.</p>
 
 <p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
 
 <p align="center"><b>By Digitpulp · Developed by Fizz</b><br>In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></p>
 
 <p align="center">
-  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glasvo%20Setup.exe"><b>⬇ Download free</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/releases/latest/download/Glassvo.UI.Setup.exe"><b>⬇ Download free</b></a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#ram-cleaner">RAM cleaner</a> &nbsp;·&nbsp;
   <a href="#built-with">Built with</a> &nbsp;·&nbsp;
   <a href="#security-and-privacy">Security</a>
 </p>
@@ -42,13 +45,29 @@
 - Animations and background work slow down during calls.
 - On a PC with about 6 GB of RAM or less, it switches to a light mode.
 - If it ever stops, the normal Windows taskbar comes back by itself.
+- While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
+
+### For video editors and coders
+
+- Your editing and coding tools (Premiere Pro, After Effects, DaVinci Resolve, CapCut, Filmora, VS Code, Visual Studio, Android Studio and others) are never touched by the memory cleaner.
+- While one of them is in front, it does not clean by itself.
+- It stays out of the way. It does not make those apps faster than your PC can run them.
+
+## RAM cleaner
+
+1. **One click** on the memory ring, top right.
+2. It asks Windows to take back memory from background apps that are **sitting idle**.
+3. The app in front, busy apps, editing and coding tools, and anything in a call are **left alone**.
+4. **Nothing is closed.** An app takes its memory back when you use it again.
+
+How much comes back depends on what is open. In one test, a single click gave back **189 MB**. Open **Task Manager > Performance > Memory** to watch it yourself.
 
 <p align="center"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/launchpad.jpg" alt="Launchpad with search" width="860"></p>
 <p align="center"><sub>Pictures are illustrations of the design. Your own apps and wallpaper will show on your PC.</sub></p>
 
 ## Install
 
-1. Click **[Glasvo Setup.exe](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/blob/main/Glasvo%20Setup.exe)** in the file list above, then click the **download button** on the right. Or use this **[direct download](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/raw/main/Glasvo%20Setup.exe)**.
+1. Click **[⬇ Download Glassvo UI](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/releases/latest/download/Glassvo.UI.Setup.exe)**. You can also click the setup file in the list above, then the **download button** on the right.
 2. Open the file you just downloaded.
 3. Click **Install**, then **Done**.
 
@@ -60,7 +79,7 @@ Windows may show a blue "Windows protected your PC" screen, because the file has
 
 **Have the older version?** Just install this one. It takes over your settings and removes the old one.
 
-**To remove it:** Settings > Apps > Glasvo > Uninstall. Your Windows taskbar and your old desktop icon places come back, and your files stay as they are.
+**To remove it:** Settings > Apps > Glassvo UI > Uninstall. Your Windows taskbar and your old desktop icon places come back, and your files stay as they are.
 
 ### What your PC needs
 
@@ -78,7 +97,7 @@ Windows 10 support is new. If something looks wrong there, please open an issue 
 |---|---|
 | Open Launchpad | Press the **Windows** key, or click the first dock icon |
 | Open the normal Windows Start menu | Right-click the first dock icon |
-| Lock, sleep, restart or shut down | Click the **Glasvo mark**, top left |
+| Lock, sleep, restart or shut down | Click the **Glassvo UI mark**, top left |
 | Hide or quit the app in front | Click the app name, top left |
 | Put a window on one half of the screen | **Window** > Left Half or Right Half |
 | Change the sound | Click the speaker, top right |
@@ -90,6 +109,8 @@ Windows 10 support is new. If something looks wrong there, please open an issue 
 The menus press the usual shortcut keys of each app (for example Ctrl+T for a new tab). A few apps use other keys, so some lines may do nothing there.
 
 ## Built with
+
+<p align="center"><img src="https://img.shields.io/badge/C%23-239120" alt="C#"> <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/Win32-0078D4" alt="Win32"> <img src="https://img.shields.io/badge/Direct3D%2011-005A9E" alt="Direct3D 11"> <img src="https://img.shields.io/badge/PowerShell-5391FE" alt="PowerShell"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-663399?logo=css&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white" alt="FFmpeg"> <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"></p>
 
 27 technologies.
 
@@ -156,13 +177,13 @@ The menus press the usual shortcut keys of each app (for example Ctrl+T for a ne
 - **Download it only from this page.** To check that your file is the original, open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash ".\Glasvo Setup.exe"
+Get-FileHash ".\Glassvo*Setup.exe"
 ```
 
 The result must be:
 
 ```text
-C1B228A3694FE2949769007FFAB6CB52CC2783D395C4C94E7FF256266161FA61
+C9E955868722AC99B724794371123F259B3B0DE268C8E07E18FC5BD3536851C7
 ```
 
 ## License
@@ -171,5 +192,5 @@ Totally free to use, at home and at work. Copyright (c) 2026 Digitpulp. All righ
 
 You may not, without written permission from Digitpulp: sell it or publish it under another name; change it or share a changed copy; or take the program apart to copy its source code, except where the law allows it. The app is provided "as is", without any warranty.
 
-<p align="center"><b>Glasvo</b><br><sub>Developed by <b>Fizz</b> · In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></sub></p>
+<p align="center"><b>Glassvo UI</b><br><sub>Developed by <b>Fizz</b> · In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></sub></p>
 <p align="center"><sub>An independent app. Not connected with Apple or Microsoft. Windows is a trademark of Microsoft.</sub></p>
