@@ -49,7 +49,8 @@
 
 - The glass is drawn once and kept, so videos and calls run freely behind it.
 - Animations and background work slow down during calls.
-- On a PC with 8 GB of RAM or less, it switches to a light mode.
+- On a PC with 11 GB of RAM or less, or 4 cores or fewer, it switches to a light mode.
+- On battery, it checks things less often, the same way a laptop itself slows down to save power.
 - If it ever stops, the normal Windows taskbar comes back by itself.
 - It starts by itself when you sign in to Windows.
 - It updates itself, so you install it only once.
