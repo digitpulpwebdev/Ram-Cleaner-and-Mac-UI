@@ -7,7 +7,7 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-235%20KB-14a86e" alt="Size 235 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-278%20KB-14a86e" alt="Size 278 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
 <p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 278 KB. Free.</p>
 
@@ -43,6 +43,7 @@
 | **Notification card** | New messages in a clean glass card |
 | **Glass desktop** | Desktop icons become tidy glass tiles on the right |
 | **Files** | A simple, fast file manager. A folder opened from any app, or with "Show in folder", appears here |
+| **Wallpapers** | A handful of original wallpapers in its own look, right from the desktop's right-click menu |
 
 ### Light on your PC
 
@@ -53,7 +54,7 @@
 - It starts by itself when you sign in to Windows.
 - It updates itself, so you install it only once.
 - In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: it reads the screen as little as it can and does not clean memory.
-- The animation when a window opens is off, to keep slower PCs smooth. You can turn on **Window Open Animation** in the control centre.
+- Windows open and close with a smooth little animation, on any PC fast enough for it. You can turn **Window Open Animation** off in the control centre.
 - The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
 
