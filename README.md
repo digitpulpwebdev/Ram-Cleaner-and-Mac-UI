@@ -54,7 +54,7 @@
 - It starts by itself when you sign in to Windows.
 - It updates itself, so you install it only once.
 - In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: it reads the screen as little as it can and does not clean memory.
-- Windows open and close with a smooth little animation, on any PC fast enough for it. You can turn **Window Open Animation** off in the control centre.
+- The animation when a window opens is off, to keep slower PCs smooth. You can turn on **Window Open Animation** in the control centre.
 - The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
 
