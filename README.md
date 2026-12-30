@@ -43,7 +43,7 @@
 | **Notification card** | New messages in a clean glass card |
 | **Glass desktop** | Desktop icons become tidy glass tiles on the right |
 | **Files** | A simple, fast file manager. A folder opened from any app, or with "Show in folder", appears here |
-| **Wallpapers** | A handful of original wallpapers in its own look, right from the desktop's right-click menu |
+| **Wallpapers** | A handful of original wallpapers in its own look, from the control centre or the desktop's right-click menu |
 
 ### Light on your PC
 
@@ -54,7 +54,7 @@
 - It starts by itself when you sign in to Windows.
 - It updates itself, so you install it only once.
 - In a meeting (Zoom, Google Meet, Teams, or whenever the camera or microphone is on) it goes quiet: it reads the screen as little as it can and does not clean memory.
-- The animation when a window opens is off, to keep slower PCs smooth. You can turn on **Window Open Animation** in the control centre.
+- Closing a window shrinks it away nicely, on any PC that can take it. The animation when a window *opens* is off by default, since it costs more; turn it on with **Window Open Animation** in the control centre.
 - The "Open" and "Save" boxes inside apps stay as Windows draws them.
 - While idle, Task Manager showed it using **about 15 MB** of memory on our test PC. It goes up while you use menus and Launchpad.
 
