@@ -9,7 +9,7 @@
 
 <p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-235%20KB-14a86e" alt="Size 235 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
-<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 236 KB. Free.</p>
+<p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 278 KB. Free.</p>
 
 <p align="center"><img src="https://github.com/digitpulpwebdev.png?size=96" width="44" alt="Fizz"></p>
 
@@ -195,7 +195,7 @@ Get-FileHash ".\Glassvo*Setup.exe"
 The result must be:
 
 ```text
-7554294B0761B4AAFADB2E98D0EA4D53A16452C342C5C20BCBB169B032EC9A75
+EEA349AAD653E15BEA9B145CEAECA3841C4AA8BE068B4FB115ABD0392E403D1E
 ```
 
 ## License
