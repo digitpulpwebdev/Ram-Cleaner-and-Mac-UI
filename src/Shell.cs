@@ -235,8 +235,7 @@ static class Taskbar
             string n = Regex.Replace(e.Cached.Name, @"( - \d+ running windows?)?( pinned)?$", "");
             // Windows 10 lists open apps here too: keep one that is open only if it has a pin of its own.
             if (!Sys.Win11 && e.Cached.Name.Contains(" running window") && !HasPin(id)) continue;
-            id = Windows_.Canon(id); if (l.Exists(delegate(App a) { return string.Equals(a.Id, id, StringComparison.OrdinalIgnoreCase); })) continue;
-            l.Add(new App { Id = id, Name = id == "Chrome" ? "Google Chrome" : n });
+            l.Add(new App { Id = id, Name = n });
         }
         return l;
     }
@@ -283,15 +282,7 @@ static class Pins
             if (list != null) return new List<App>(list);
             List<App> l = new List<App>();
             if (File.Exists(F))
-            {
-                foreach (string s in File.ReadAllLines(F))
-                {
-                    string[] p = s.Split('\t'); if (p.Length != 2) continue;
-                    string id = Windows_.Canon(p[0]);   // was pinned once per Chrome profile: now one icon
-                    if (l.Exists(delegate(App a) { return string.Equals(a.Id, id, StringComparison.OrdinalIgnoreCase); })) continue;
-                    l.Add(new App { Id = id, Name = id == "Chrome" ? "Google Chrome" : p[1] });
-                }
-            }
+                foreach (string s in File.ReadAllLines(F)) { string[] p = s.Split('\t'); if (p.Length == 2) l.Add(new App { Id = p[0], Name = p[1] }); }
             else
             {
                 Taskbar.Restore(false);
@@ -341,12 +332,9 @@ static class Windows_
         if (ids.TryGetValue(h, out k) && round - k.Value < 40) return k.Key;
         IntPtr p; string s = "";
         try { Init(); s = Take(resolver.ForWindow(h, out p, IntPtr.Zero, IntPtr.Zero, IntPtr.Zero), p); } catch (Exception e) { Program.Log(e); }
-        s = Canon(s);
         ids[h] = new KeyValuePair<string, int>(s, round);
         return s;
     }
-    // Chrome gives each profile its own id so Windows can keep them apart on the taskbar; one Chrome icon, Mac-style, reads better here.
-    public static string Canon(string id) { return id == "Chrome" || id.StartsWith("Chrome.UserData.Profile", StringComparison.OrdinalIgnoreCase) ? "Chrome" : id; }
 
     // Pinned shortcuts by app id. Needed for apps such as Chrome profiles.
     [System.Runtime.ExceptionServices.HandleProcessCorruptedStateExceptions]

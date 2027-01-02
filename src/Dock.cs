@@ -535,6 +535,7 @@ class Controller
             {
                 if (Dock.Same(a.Id, Program.FilesId) && File.Exists(Program.Files)) { Sys.AllowSetForegroundWindow(-1); if (!Folders.Send("", "")) Process.Start(Program.Files); }   // Files is probably already open (it is pre-warmed); no need to pay for a whole new process just to tell it so
                 else if (l != null) Process.Start(l);
+                else if (a.Id.StartsWith("Chrome.UserData.Profile")) Process.Start("chrome.exe", "--profile-directory=\"Profile " + a.Id.Substring(23) + "\"");
                 else try { Process.Start(new ProcessStartInfo("shell:AppsFolder\\" + a.Id) { UseShellExecute = true }); } catch { Process.Start("explorer.exe", "shell:AppsFolder\\" + a.Id); }
             }
             catch (Exception e) { Program.Log(e); }
