@@ -7,7 +7,7 @@
 
 <h1 align="center">Glassvo UI <sup><sub>0.1</sub></sup></h1>
 
-<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-278%20KB-14a86e" alt="Size 278 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
+<p align="center"><img src="https://img.shields.io/badge/version-0.1-6e56cf" alt="Version 0.1"> <img src="https://img.shields.io/badge/release-December%202026-ff5a36" alt="Released December 2026"> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4" alt="Windows 10 and 11"> <img src="https://img.shields.io/badge/size-279%20KB-14a86e" alt="Size 279 KB"> <img src="https://img.shields.io/badge/price-free-brightgreen" alt="Free"></p>
 
 <p align="center">A glass dock, menu bar and Launchpad for Windows 10 and 11.<br>One small file, 279 KB. Free.</p>
 
@@ -199,6 +199,17 @@ The result must be:
 ```text
 7937DF63C654695E67666BFF9E195B1C489A38114F820F60137B9C046A5B9F53
 ```
+
+## If Windows warns you about it
+
+Glassvo UI is new and unsigned, so on a PC that has never seen it before, Windows can be cautious the first time. This is normal for small, independent software and nothing to worry about.
+
+<p align="center"><img src="https://raw.githubusercontent.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/media/assets/troubleshoot.jpg" width="860" alt="Two steps: SmartScreen More info then Run anyway, and restoring a Defender quarantine"></p>
+
+- **"Windows protected your PC" (SmartScreen), when you open the setup file:** click **More info**, then **Run anyway**. This only appears the first time a new version is downloaded by few people; it goes away as more people run it safely.
+- **Microsoft Defender shows "Trojan:Script/Wacatac.H!ml" or removes the file:** this is a known false positive on this app (it is not malware), already reported to Microsoft for review. Open **Windows Security → Virus & threat protection → Protection history**, find the item, and choose **Restore** or **Allow on device**. You can also check [Microsoft's own write-up on this detection](https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan%3AWin32%2FWacatac) — it is one of the most commonly over-triggered detections on brand-new, unsigned software.
+- **"This application could not be started" / a .NET Framework error:** this means .NET Framework on that PC needs repairing, not a problem with Glassvo UI. Run [Microsoft's .NET Framework Repair Tool](https://learn.microsoft.com/en-us/dotnet/framework/install/repair), or Windows Update, then try installing again.
+- Still stuck? Open an [issue on this page](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/issues) with a screenshot, and it will be looked at.
 
 ## License
 
