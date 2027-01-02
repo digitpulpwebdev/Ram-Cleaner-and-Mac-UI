@@ -211,11 +211,13 @@ Glassvo UI is new and unsigned, so on a PC that has never seen it before, Window
 - **"This application could not be started" / a .NET Framework error:** this means .NET Framework on that PC needs repairing, not a problem with Glassvo UI. Run [Microsoft's .NET Framework Repair Tool](https://learn.microsoft.com/en-us/dotnet/framework/install/repair), or Windows Update, then try installing again.
 - Still stuck? Open an [issue on this page](https://github.com/digitpulpwebdev/Ram-Cleaner-and-Mac-UI/issues) with a screenshot, and it will be looked at.
 
+## Source code
+
+The full source is in [`src/`](src) — open source, under the MIT license below. To build it yourself: `src\build.ps1 -To <a folder>` (needs the C# compiler that ships with Windows, no other tools), then `src\setup\make.ps1 -Src src -Out "Glassvo UI Setup.exe"` for the installer.
+
 ## License
 
-Totally free to use, at home and at work. Copyright (c) 2026 Digitpulp. All rights reserved. The source code is not public.
-
-You may not, without written permission from Digitpulp: sell it or publish it under another name; change it or share a changed copy; or take the program apart to copy its source code, except where the law allows it. The app is provided "as is", without any warranty.
+MIT — totally free to use, modify and share, at home and at work. Copyright (c) 2026 Digitpulp. See [LICENSE](LICENSE). The app is provided "as is", without any warranty.
 
 <p align="center"><b>Glassvo UI</b><br><sub>Developed by <b>Fizz</b> · In collaboration with <b>Digitpulp</b> · Authorised by <b>Digitpulp</b></sub></p>
 <p align="center"><sub>An independent app. Not connected with Apple or Microsoft. Windows is a trademark of Microsoft.</sub></p>
